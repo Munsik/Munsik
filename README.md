@@ -22,7 +22,7 @@ here are built to work offline and to pass a security review.
 | [engineering-notes](https://munsik.github.io/engineering-notes/) | Notes on running Elastic in production, in Korean and English | Official docs explain features. These notes explain the decisions: what to choose, why, and how to check it worked |
 | [elastic-slack-automation](https://github.com/Munsik/elastic-slack-automation) | Slack bot for Elastic Agent Builder and Workflows | Puts an agent where the team already works, with a checklist for taking it from POV to production |
 | [es-disk-probe](https://github.com/Munsik/es-disk-probe) | Read-only disk I/O diagnostics for Elasticsearch nodes | Turns "the disk is slow" into evidence the VM, storage or hardware owner can act on |
-| [elasticSA](https://github.com/Munsik/elasticSA) | Search demos and hands-on labs | Lexical, vector and hybrid search with reranking side by side, plus agent chat and tracing |
+| [es-hybrid-search-lab](https://github.com/Munsik/es-hybrid-search-lab) | Search demos and hands-on labs | Lexical, vector and hybrid search with reranking side by side, plus agent chat and tracing |
 
 ## From the notes
 
