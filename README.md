@@ -16,13 +16,15 @@ here are built to work offline and to pass a security review.
 
 ## Start here
 
-| | What it is | Why it exists |
-|---|---|---|
-| [airgapped-es-diag-analyzer](https://github.com/Munsik/airgapped-es-diag-analyzer) | Offline analyzer for Elasticsearch diagnostic bundles | Some sites can't send diagnostic files out. This gives them the same depth of analysis inside the network |
-| [engineering-notes](https://munsik.github.io/engineering-notes/) | Notes on running Elastic in production, in Korean and English | Official docs explain features. These notes explain the decisions: what to choose, why, and how to check it worked |
-| [elastic-slack-automation](https://github.com/Munsik/elastic-slack-automation) | Slack bot for Elastic Agent Builder and Workflows | Puts an agent where the team already works, with a checklist for taking it from POV to production |
-| [es-disk-probe](https://github.com/Munsik/es-disk-probe) | Read-only disk I/O diagnostics for Elasticsearch nodes | Turns "the disk is slow" into evidence the VM, storage or hardware owner can act on |
-| [es-hybrid-search-lab](https://github.com/Munsik/es-hybrid-search-lab) | Search demos and hands-on labs | Lexical, vector and hybrid search with reranking side by side, plus agent chat and tracing |
+**[Engineering Notes](https://munsik.github.io/engineering-notes/en/)** · [한국어](https://munsik.github.io/engineering-notes/)
+
+I write about decisions I’ve had to make in search, security and operations. You can follow the reasoning, try an experiment in your browser or take a tool into your own environment.
+
+| What would you like to do? | Where to start |
+|---|---|
+| Compare BM25, vector search and reranking, or try a SIEM rule | [Experiments](https://munsik.github.io/engineering-notes/en/experiments/) · [실험실](https://munsik.github.io/engineering-notes/experiments/) |
+| Diagnose a cluster offline, investigate disk latency or connect Slack | [Tools](https://munsik.github.io/engineering-notes/en/tools/) · [운영 도구](https://munsik.github.io/engineering-notes/tools/) |
+| Build a search demo or revisit a workshop | [Workshops](https://munsik.github.io/engineering-notes/en/workshops/) · [워크숍](https://munsik.github.io/engineering-notes/workshops/) |
 
 ## From the notes
 
