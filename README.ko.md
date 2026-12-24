@@ -10,15 +10,15 @@
 
 [Engineering Notes](https://munsik.github.io/engineering-notes/)에 현장에서 고민했던 문제와 실측 결과, 직접 해 볼 수 있는 실습을 모아 두었습니다.
 
-- [실험실](https://munsik.github.io/engineering-notes/experiments/) · BM25에 벡터 검색이나 재정렬을 더하면 어떤 결과가 달라질까요? SIEM 탐지 규칙은 예제 이벤트에 어떻게 반응할까요?
+- [실험실](https://munsik.github.io/engineering-notes/experiments/) · BM25에 vector 검색이나 reranking을 더하면 어떤 결과가 달라질까요? SIEM 탐지 규칙은 예제 이벤트에 어떻게 반응할까요?
 - [운영 도구](https://munsik.github.io/engineering-notes/tools/) · 폐쇄망에서 클러스터를 진단하거나 디스크 지연을 분석하고 싶을 때, Slack 연동을 검토할 때 참고하세요.
 - [워크숍](https://munsik.github.io/engineering-notes/workshops/) · 검색 데모를 만들거나 참석했던 실습을 복습할 수 있습니다.
 
 ## 추천 글
 
-- [청킹과 임베딩부터 하이브리드 검색과 재정렬까지](https://munsik.github.io/engineering-notes/search/06-retrieval-layer/)
+- [chunking과 embedding부터 hybrid 검색과 reranking까지](https://munsik.github.io/engineering-notes/search/06-retrieval-layer/)
 - [권한과 출처를 고려해 모델에 전달할 정보 고르기](https://munsik.github.io/engineering-notes/search/07-context-assembly/)
-- [검색을 유지하면서 임베딩 모델 바꾸기](https://munsik.github.io/engineering-notes/search/08-model-dependency/)
+- [검색을 유지하면서 embedding 모델 바꾸기](https://munsik.github.io/engineering-notes/search/08-model-dependency/)
 - [Agent Builder와 Workflows 운영](https://munsik.github.io/engineering-notes/search/09-agents-in-production/)
 - [검색 순위와 모델에 전달한 정보의 품질 평가](https://munsik.github.io/engineering-notes/search/12-context-metrics/)
 - [보안 검토 질문에 근거를 갖춰 답하기](https://munsik.github.io/engineering-notes/access/05-security-review/)
