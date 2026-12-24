@@ -13,6 +13,8 @@ A question I often ask during a demo is “How will the team know why this resul
 - [Experiments](https://munsik.github.io/engineering-notes/en/experiments/) · What changes when I add vector search or reranking to BM25? How does a SIEM rule behave on sample events?
 - [Tools](https://munsik.github.io/engineering-notes/en/tools/) · How do I diagnose a cluster offline, investigate disk latency or connect Slack?
 - [Workshops](https://munsik.github.io/engineering-notes/en/workshops/) · Build a search demo or revisit a hands-on session.
+- [Engineering Mythbusters](https://munsik.github.io/engineering-mythbusters/?lang=en) · Call common claims about Elasticsearch true or false, then compare your call with recorded runs.
+- [Signal Harbor](https://munsik.github.io/signal-harbor/) · Learn the Elastic Stack by steering a rescue boat. A free browser game in English and Korean.
 
 ## Selected notes
 

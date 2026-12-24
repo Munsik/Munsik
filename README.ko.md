@@ -13,6 +13,8 @@
 - [실험실](https://munsik.github.io/engineering-notes/experiments/) · BM25에 vector 검색이나 reranking을 더하면 어떤 결과가 달라질까요? SIEM 탐지 규칙은 예제 이벤트에 어떻게 반응할까요?
 - [운영 도구](https://munsik.github.io/engineering-notes/tools/) · 폐쇄망에서 클러스터를 진단하거나 디스크 지연을 분석하고 싶을 때, Slack 연동을 검토할 때 참고하세요.
 - [워크숍](https://munsik.github.io/engineering-notes/workshops/) · 검색 데모를 만들거나 참석했던 실습을 복습할 수 있습니다.
+- [Engineering Mythbusters](https://munsik.github.io/engineering-mythbusters/?lang=ko) · Elasticsearch에 대해 자주 듣는 말이 맞는지 먼저 판단하고, 측정 결과와 비교해 보세요.
+- [Signal Harbor](https://munsik.github.io/signal-harbor/) · 구조선을 조종하면서 Elastic Stack을 배우는 무료 웹 게임입니다. 한국어와 영어로 할 수 있습니다.
 
 ## 추천 글
 
