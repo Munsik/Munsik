@@ -1,6 +1,6 @@
 [English](README.md) · **한국어**
 
-# Munsik Kim
+# 김문식 (Munsik Kim)
 
 서울에서 Elastic의 Principal Solutions Architect로 일하고 있습니다. 처음 10년은 기업 보안을 담당하며 도입할 제품을 검토하는 고객의 입장에 있었습니다. 이후 컨설턴트로 검색·보안·옵저버빌리티 플랫폼을 구축하고 운영팀에 인계했습니다. 지금은 설계 논의를 시작할 때부터 실제 운영에 들어간 뒤까지 고객과 함께합니다.
 
@@ -15,6 +15,7 @@
 - [워크숍](https://munsik.github.io/engineering-notes/workshops/) · 검색 데모를 만들거나 참석했던 실습을 복습할 수 있습니다.
 - [Engineering Mythbusters](https://munsik.github.io/engineering-mythbusters/?lang=ko) · Elasticsearch에 대해 자주 듣는 말이 맞는지 먼저 판단하고, 측정 결과와 비교해 보세요.
 - [Signal Harbor](https://munsik.github.io/signal-harbor/) · 구조선을 조종하면서 Elastic Stack을 배우는 무료 웹 게임입니다. 한국어와 영어로 할 수 있습니다.
+- [새벽 3시 장애 당직](https://munsik.github.io/oncall-3am/?lang=ko) · 장애가 난 Elasticsearch 클러스터를 살펴보고 어떻게 대응할지 결정하는 게임입니다. 사건은 세 개이고 한 판에 2분쯤 걸립니다.
 
 ## 추천 글
 
