@@ -15,6 +15,7 @@ A question I often ask during a demo is “How will the team know why this resul
 - [Workshops](https://munsik.github.io/engineering-notes/en/workshops/) · Build a search demo or revisit a hands-on session.
 - [Engineering Mythbusters](https://munsik.github.io/engineering-mythbusters/?lang=en) · Call common claims about Elasticsearch true or false, then compare your call with recorded runs.
 - [Signal Harbor](https://munsik.github.io/signal-harbor/) · Learn the Elastic Stack by steering a rescue boat. A free browser game in English and Korean.
+- [On Call at 3 A.M.](https://munsik.github.io/oncall-3am/?lang=en) · Look into a failing Elasticsearch cluster and decide what to do while the clock runs. Three incidents, about two minutes each.
 
 ## Selected notes
 
